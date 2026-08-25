@@ -1,0 +1,5 @@
+{
+  "name": "Ideogram 4",
+  "user": "ubuntu",
+  "install": "pip install -e . && pip install pre-commit"
+}
